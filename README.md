@@ -10,4 +10,5 @@ Code used to perform a structural identifiability analysis on Eqs. 78-81 in the 
 - ident_cwd_reparameterization.jl finds a reparameterization of Eqs. 78-81 that is structurally identifiable. 
 - ident_cwd_rescaled.jl shows that the reparameterized model is structurally identifiable. 
 - z_create_cwd_model.m creates Eqs. 78-81 for the STRIKE-GOLD implementation referenced in the article and can be used to find the scaling symmetry in Eqs. 78-81 or can be used to reparameterize the model to break the identifiability issue. 
+- Project.toml and Manifest.toml included for rerunning the code. Julia Version: "1.13.0-rc1"
 
