@@ -1,5 +1,4 @@
-# code for The effect of predation on the dynamics of Chronic Wasting Disease in deer. 
-
+# The effect of predation on the dynamics of Chronic Wasting Disease in deer code. 
 
 ## /code/julia-identifiability-code
 
