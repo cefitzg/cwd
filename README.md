@@ -28,3 +28,16 @@ Code used to confirm symbolic calculations. Maple version: 2022.
 - sie_ss.mw finds the equilibria of Eqs. 7-9. 
 - siew_ss.mw finds the equilibria of Eqs. 42-45. 
 
+## /code/matlab-code
+
+Code used to produce many of the figures in the paper. MATLAB version: 2026a. 
+
+- det_sie_and_hopf.m deterministic simulation of Eq. 7-9 for variable \rho_i W (Figure 3) and plots the different regions of parameter space found through the bifurcation analysis (Figure 1). 
+- sie_gillespie.m stochastic simulation of Eq. 7-9 for varied \rho_i W as described in the paper. This script generates Figures 4-7. 
+- sie_gillespie_elim_prob.m Calculates the probability of the long-term survival of the disease through repeated stochastic simulation of Eq. 7-9 for varied \rho_i W. This script generates Figure 8. 
+- sie_gillespie_delay_control.m stochastic simulation of Eq. 7-9 for varied \rho_i W with wolves introudced after a delay (when the infected animals hit 1/20th of the carrying capacity) instead of at the start of the simulation. This script generates Figures 9, 10. 
+- det_siew_sim.m deterministic simulation of Eq. 42-45 for variable omega. This script generates Figure 11. 
+- siew_gillespie.m stochastic simulation of Eq. 42-45 for varied omega as described in the paper. This script generates Figures 12.
+- siew_gillespie_elim_prob.m Calculates the probability of the long-term survival of the disease through repeated stochastic simulation of Eq. 42-45 for varied omega. This script generates Figure 13.
+
+
